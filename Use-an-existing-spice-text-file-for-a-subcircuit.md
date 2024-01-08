@@ -19,7 +19,7 @@ the symbol is defined as follows:
 
 ![2](https://github.com/StefanSchippers/xschem/assets/69359491/db2f6c2b-3a4f-4a1b-bb76-861d13c6b964)
 
-When netlisting the testbench the port order (the @pinlist in the `format` string)
+When netlisting the testbench the port order (the `@pinlist` in the `format` string)
 of the `x1` instance call will match the order in the file `symbol_include.cir`:
 ```
 ** sch_path: /home/schippes/.xschem/xschem_library/symbol_include/tb_symbol_include.sch
